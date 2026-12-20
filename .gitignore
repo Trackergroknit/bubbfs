@@ -1,0 +1,25 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local data / runtime output
+data/*
+!data/.gitkeep
+logs/
+*.log
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
